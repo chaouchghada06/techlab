@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rejoindre TechLab Kairouan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+  <h1>Rejoindre IC TechLab Kairouan</h1>
+  <p class="description">
+    Ce n’est pas une formation classique. C’est une communauté d’autoformation
+    basée sur la pratique, les projets et la résolution de problèmes.
+  </p>
+
+  <form id="techlabForm">
+
+    <label>Nom et Prénom</label>
+    <input type="text" id="name" required>
+
+    <label>Niveau d’étude</label>
+    <input type="text" id="level" required>
+
+    <label>Spécialité</label>
+    <input type="text" id="speciality" required>
+
+    <label>Contact (WhatsApp / Email)</label>
+    <input type="text" id="contact" required>
+
+    <label>Pourquoi veux-tu rejoindre ce projet ?</label>
+    <textarea id="why" required></textarea>
+
+    <label>Que fais-tu quand tu bloques ?</label>
+    <textarea id="problem" required></textarea>
+
+    <label>Tu préfères :</label>
+    <div class="radio-group">
+      <label><input type="radio" name="comprendre" value="Comprendre pourquoi" required> Comprendre pourquoi ça marche</label>
+      <label><input type="radio" name="comprendre" value="Juste que ça marche"> Juste que ça marche</label>
+    </div>
+
+    <label>Tu préfères apprendre par :</label>
+    <div class="radio-group">
+      <label><input type="radio" name="apprentissage" value="Théorie" required> Théorie</label>
+      <label><input type="radio" name="apprentissage" value="Pratique"> Pratique</label>
+    </div>
+
+    <label>Prêt à t’investir sans certificat ?</label>
+    <div class="radio-group">
+      <label><input type="radio" name="engagement" value="Oui" required> Oui</label>
+      <label><input type="radio" name="engagement" value="Non"> Non</label>
+    </div>
+
+    <label>Ton objectif dans 2–3 ans ?</label>
+    <textarea id="goal" required></textarea>
+
+    <button type="submit">Envoyer</button>
+
+  </form>
+
+  <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
